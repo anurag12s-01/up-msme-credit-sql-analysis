@@ -1,0 +1,5 @@
+loan_band,count,npa_rate_pct,avg_loan_lakh
+Micro (<5L),5011,17.7,3.4
+Small (5-25L),17034,14.75,11.8
+Medium (25L-1Cr),2931,14.12,37.3
+Large (>1Cr),24,12.5,119.4

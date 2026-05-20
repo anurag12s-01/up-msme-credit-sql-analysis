@@ -1,0 +1,13 @@
+district,estimated_demand_crore,actual_disbursed_crore,credit_gap_crore,penetration_pct
+Ghaziabad,11500,397.5,11102.5,3.5
+Lucknow,9800,430.2,9369.8,4.4
+Kanpur Nagar,8200,398.7,7801.3,4.9
+Meerut,7200,326.7,6873.3,4.5
+Agra,6100,330.4,5769.6,5.4
+Varanasi,5800,257.0,5543.0,4.4
+Moradabad,5100,172.2,4927.8,3.4
+Allahabad,4900,232.7,4667.3,4.7
+Bareilly,4200,222.4,3977.6,5.3
+Gorakhpur,3800,197.4,3602.6,5.2
+Mathura,3100,166.6,2933.4,5.4
+Aligarh,2900,171.0,2729.0,5.9

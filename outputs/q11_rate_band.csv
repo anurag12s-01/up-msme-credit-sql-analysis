@@ -1,0 +1,4 @@
+rate_band,loans,npa_rate_pct,avg_loan_lakh
+Low (<=9.5%),6225,12.93,13.4
+Mid (9.5-11%),13245,15.52,13.1
+High (>11%),5530,17.29,13.3
